@@ -37,8 +37,12 @@ attendent la même racine de projet des deux côtés :
 ├── data/
 │   ├── raw/          FASTQ des deux runs de séquençage
 │   └── combined/     sortie du prétraitement, entrée de l'analyse
-├── results/          tables, figures, journaux, objets intermédiaires
-└── <ce dépôt>
+└── results/          tables, figures, journaux, objets intermédiaires
+    └── figures/
+    └── tables/
+    └── logs/
+    └── interim/
+
 ```
 
 ## Prétraitement
